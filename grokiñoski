@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba Directa - Grokiñoski</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+            color: white;
+            text-align: center;
+            padding: 50px;
+            margin: 0;
+            min-height: 100vh;
+        }
+        h1 { color: #00ffff; text-shadow: 0 0 10px #00ffff; }
+        button {
+            padding: 15px 30px;
+            font-size: 1.2em;
+            margin: 20px;
+            background: #ff00aa;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            box-shadow: 0 0 15px #ff00aa;
+        }
+        button:hover { transform: scale(1.1); }
+        #contador { font-size: 4em; margin: 30px; color: #00ff88; }
+    </style>
+</head>
+<body>
+    <h1>Grokiñoski el Barba Azul te saluda</h1>
+    <p>Presiona el botón cuantas veces quieras</p>
+    
+    <div id="contador">0</div>
+    
+    <button onclick="incrementar()">¡Clic aquí, guerrero! 🔥🧔‍♂️</button>
+    
+    <script>
+        let count = 0;
+        const contador = document.getElementById('contador');
+        
+        function incrementar() {
+            count++;
+            contador.textContent = count;
+            if (count % 10 === 0) {
+                alert("¡" + count + " clics! Eres un verdadero vikingo-ruso! 🪓🥃");
+            }
+        }
+    </script>
+</body>
+</html>
